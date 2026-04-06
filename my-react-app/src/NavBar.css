@@ -1,0 +1,23 @@
+/* src/NavBar.css */
+nav {
+  background-color: #333;
+  padding: 10px;
+}
+
+nav ul {
+  display: flex;          /* horizontal layout */
+  list-style: none;       /* remove bullets */
+  margin: 0;
+  padding: 0;
+  gap: 20px;              /* spacing between links */
+}
+
+nav ul li a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+nav ul li a:hover {
+  text-decoration: underline;
+}
